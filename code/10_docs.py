@@ -90,7 +90,7 @@ EARLY = [
     ("Nissim and Penman (1999)", "https://doi.org/10.2139/ssrn.161222", "reported a median return on net operating assets of 10.3% for companies on the New York and American exchanges in 1963-1996. Their measure, period and exchanges differ, so the levels are not comparable."),
 ]
 ADDS = "This benchmark adds an open, rebuildable source for every number, sample sizes and ranges beside every median, sensitivity to definitions, and a check against original filings."
-CITE = f"Ayolka, F. A. (2026). *{ARCH}* (Version 2026-12-27) [Dataset]. Zenodo. {DOI}"
+CITE = f"Ayolka, F. A. (2026). *{ARCH}* (Version 1.0.0) [Dataset]. Zenodo. {DOI}"
 README = f"""# {TITLE}
 
 Maintainer: Flavia Abane Ayolka, Independent Researcher, Westbrook, Maine, {ORC}. Code: MIT. Compiled data and documents: CC BY 4.0.
