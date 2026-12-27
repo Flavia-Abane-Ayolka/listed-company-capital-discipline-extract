@@ -1,0 +1,6 @@
+rule,sic_low,sic_high,companies_ever_in_range,company_years_in_range
+retail_trade_NAICS_44_45,5200.0,5999.0,689,4407
+grocery_wholesale_NAICS_4244,5140.0,5149.0,38,241
+food_manufacturing_NAICS_311,2000.0,2099.0,274,1589
+extra company-years removed only by the ever rule,,,193,725
+individually named companies,,,2,30

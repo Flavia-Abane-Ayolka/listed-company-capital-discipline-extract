@@ -1,0 +1,72 @@
+sic,sic_title,naics,naics_title,sic_excluded,naics_in_rule,kind,companies_in_sample_with_this_sic
+5122.0,"Drugs, Drug Proprietaries, and Druggists' Sundries (vitamins sold via retail method)",446191,Food (Health) Supplement Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",16
+5122.0,"Drugs, Drug Proprietaries, and Druggists’ Sundries (cosmetics sold via retail method)",446120,"Cosmetics, Beauty Supplies, and Perfume Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",16
+5122.0,"Drugs, Drug Proprietaries, and Druggists’ Sundries (drugs and sundries sold via retail method)",446110,Pharmacies and Drug Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",16
+5045.0,"Computers and Computer Peripheral Equipment and Software (computers, peripherals, and software sold via retail method)",443120,Computer and Software Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",14
+5065.0,"Electronic Parts and Equipment, NEC (modems and other computer components sold via retail method)",443120,Computer and Software Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",14
+5065.0,"Electronic Parts and Equipment, NEC (amateur radios, CB's, intercommunications equipment, public address equipment, and similar communications equipment sold via retail method)",443112,"Radio, Television, and Other Electronics Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",14
+5171.0,Petroleum Bulk Stations and Terminals (LP gas sold to final consumer),454312,Liquefied Petroleum Gas (Bottled Gas) Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",11
+5171.0,Petroleum Bulk Stations and Terminals (heating oil sold to final consumer),454311,Heating Oil Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",11
+5063.0,"Electrical Apparatus and Equipment, Wiring Supplies, and Construction Materials (electrical supplies, equipment, and apparatus sold via retail method)",444190,Other Building Material Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",7
+5047.0,"Medical, Dental, and Hospital Equipment and Supplies (medical, dental, and hospital equipment and supplies sold via retail method)",446199,All Other Health and Personal Care Stores ,False,True,"possible leak: NAICS in rule, SIC not excluded",7
+5072.0,Hardware (hardware sold via retail method),444130,Hardware Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",4
+5099.0,"Durable Goods, NEC (coin-operated game machines sold via retail method)",451120,"Hobby, Toy, and Game Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",3
+5099.0,"Durable Goods, NEC (ammunition and firearms sold via retail method)",451110,Sporting Goods Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",3
+5013.0,Motor Vehicle Supplies and New Parts (auto parts sold via retail method),441310,Automotive Parts and Accessories Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",3
+5099.0,"Durable Goods, NEC (gas lighting fixtures, rough timbers, and other wood or construction materials sold via retail method)",444190,Other Building Material Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",3
+5099.0,"Durable Goods, NEC (prerecorded audio and video tapes and discs sold via retail method)",451220,"Prerecorded Tape, Compact Disc, and Record Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",3
+5094.0,"Jewelry, Watches, Precious Stones, and Precious Metals (jewelry and related goods sold via retail method)",448310,Jewelry Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",2
+5031.0,"Lumber, Plywood, Millwork, and Wood Panels (sold via retail method)",444110,Home Centers,False,True,"possible leak: NAICS in rule, SIC not excluded",2
+5014.0,Tires and Tubes (tires and tubes sold via retail method),441320,Tire Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+723.0,"Crop Preparation Services for Market, Except Cotton Ginning (custom grain grinding)",311119,Other Animal Food Manufacturing,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+751.0,"Livestock Services, Except Veterinary (custom slaughtering)",311611,Animal (except Poultry) Slaughtering,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+4789.0,"Transportation Services, NEC (dining car operations on a fee or contract basis)",722310,Food Service Contractors,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+2899.0,"Chemicals and Chemical Preparations, NEC (table salt)",311942,Spice and Extract Manufacturing,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5015.0,"Motor Vehicle Parts, Used (used auto parts sold via the retail method)",441310,Automotive Parts and Accessories Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5064.0,"Electrical Appliances, Television and Radio Sets (ceiling fans sold via retail method)",444190,Other Building Material Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5049.0,"Professional Equipment and Supplies, NEC (religious and teacher's school supplies sold via retail method)",453210,Office Supplies and Stationery Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5064.0,"Electrical Appliances, Television and Radio Sets (household appliances sold via retail method)",443111,Household Appliance Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5064.0,"Electrical Appliances, Television and Radio Sets (television and radio sets sold via retail method)",443112,"Radio, Television, and Other Electronics Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5033.0,"Roofing, Siding, and Insulation Materials (roofing, siding, and insulation materials sold via retail method)",444190,Other Building Material Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5039.0,"Construction Materials, NEC (glass sold via retail method)",444190,Other Building Material Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5083.0,Farm and Garden Machinery and Equipment (lawn and garden equipment sold via retail method),444210,Outdoor Power Equipment Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5092.0,Toys and Hobby Goods and Supplies (toys and hobby goods and supplies sold via retail method),451120,"Hobby, Toy, and Game Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5091.0,Sporting and Recreational Goods and Supplies (sporting and recreational goods sold via retail method),451110,Sporting Goods Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5087.0,Service Establishment Equipment and Supplies (beauty and barber shop equipment and supplies sold via retail method),446120,"Cosmetics, Beauty Supplies, and Perfume Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5085.0,Industrial Supplies (sold via retail method),453998,All Other Miscellaneous Store Retailers (except Tobacco Stores),False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5032.0,"Brick, Stone, and Related Construction Materials (brick, stone, and related construction materials sold via retail method)",444190,Other Building Material Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5044.0,Office Equipment (office equipment sold via retail method),453210,Office Supplies and Stationary Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5023.0,Homefurnishings (floor coverings sold via retail method),442210,Floor Covering Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5021.0,Furniture (furniture sold via the retail method),442110,Furniture Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5113.0,Industrial and Personal Service Paper (industrial and personal service paper sold via retail method),453998,All Other Miscellaneous Store Retailers (except Tobacco Stores),False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5112.0,Stationery and Office Supplies (stationery and office supplies sold via retail method),453210,Office Supplies and Stationery Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5111.0,Printing and Writing Paper (printing and writing paper sold via retail method),453210,Office Supplies and Stationary Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5074.0,Plumbing and Heating Equipment and Supplies (Hydronics)(plumbing and hydronic heating equipment sold via retail method),444190,Other Building Material Dealers,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5136.0,Men's and Boys' Clothing and Furnishings (uniforms and work clothing sold via retail method),448190,Other Clothing Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5137.0,"Women's, Children's, and Infants' Clothing and Accessories (selling a general line of womens clothing via retail method)",448120,Women's Clothing Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5131.0,"Piece Goods, Notions, and Other Dry Goods (piece goods, notions, and other dry goods sold via retail method)",451130,"Sewing, Needlework, and Piece Goods Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5136.0,"Men's and Boys' Clothing and Furnishings (men's and boys' apparel, except uniforms and work clothing, sold via retail method)",448110,Men's Clothing Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5137.0,"Women’s, Children’s, and Infants’ Clothing and Accessories (uniforms and work clothing sold via retail method)",448190,Other Clothing Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5137.0,"Women's, Children's and Infants' Clothing and Accessories (selling a general line of children's and infants' clothing via retail method)",448130,Children's and Infants' Clothing Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5139.0,Footwear (footwear sold via retail method),448210,Shoe Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5153.0,Grain and Field Beans (grain and field beans sold via retail method),444220,"Nurseries, Garden Centers, and Farm Supply Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5162.0,"Plastics Materials and Basic Forms and Shapes (plastics materials, forms, and basic shapes sold via retail method)",453998,All Other Miscellaneous Store Retailers (except Tobacco Stores),False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5159.0,"Farm-Product Raw Materials, NEC (farm-product raw materials sold via retail method)",444220,"Nurseries, Garden Centers, and Farm Supply Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5181.0,Beer and Ale (beer and ale sold via retail method),445310,"Beer, Wine, and Liquor Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5182.0,Wine and Distilled Alcoholic Beverages (wine and distilled alcoholic beverages sold via retail method),445310,"Beer, Wine, and Liquor Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5191.0,Farm Supplies (lawn and garden supplies sold via retail method),444220,"Nurseries, Garden Centers, and Farm Supply Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5192.0,"Books, Periodicals, and Newspapers (sold via retail method)",451211,Book Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5193.0,"Flowers, Nursery Stock, and Florists’ Supplies (sold via retail method)",444220,"Nurseries, Garden Centers, and Farm Supply Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5194.0,Tobacco and Tobacco Products (sold via retail method),453991,Tobacco Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5199.0,"Nondurable Goods, NEC (curios, statuary, gifts, novelties, and souvenirs sold via retail method)",453220,"Gift, Novelty, and Souvenir Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5199.0,"Nondurable Goods, NEC (pets, pet supplies and tropical fish sold via retail method)",453910,Pet and Pet Supplies Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+5199.0,"Nondurable Goods, NEC (smokers' supplies sold via retail method)",453991,Tobacco Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+7378.0,Computer Maintenance and Repair (sales locations providing supporting repair services as major source of receipts),443120,Computer and Software Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+7622.0,Radio and Television Repair Shops (new retail sales combined with repair-repair services as major source of receipts),443112,"Radio, Television, and Other Electronics Stores",False,True,"possible leak: NAICS in rule, SIC not excluded",0
+7623.0,Refrigeration and Air-Conditioning Services and Repair Shops (new retail sales combined with repair-repair services as major source of receipts),443111,Household Appliance Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+7629.0,"Electrical and Electronic Repair Shops, NEC (new retail sales combined with repair-repair services as major source of receipts)",443111,Household Appliance Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+7631.0,"Watch, Clock, and Jewelry Repair (new retail sales combined with repair-repair services as major source of receipts)",448310,Jewelry Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+7699.0,"Repair Shops and Related Services, NEC (custom picture framing shops)",442299,All Other Home Furnishings Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+7699.0,"Repair Shops and Related Services, NEC (new power tool retail sales combined with repair-repair services as major source of receipts)",444130,Hardware Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+7699.0,"Repair Shops and Related Services, NEC (new lawn and garden equipment retail sales combined with repair-repair services as major source of receipts)",444210,Outdoor Power Equipment Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
+7699.0,"Repair Shops and Related Services, NEC (new bicycle retail sales combined with repair-repair services for bicycles as major source of receipts)",451110,Sporting Goods Stores,False,True,"possible leak: NAICS in rule, SIC not excluded",0
