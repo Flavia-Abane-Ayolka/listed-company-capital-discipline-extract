@@ -67,6 +67,7 @@ def yv(m, y, p="p50"):
 
 
 D = Document()
+BLOCKS = []  # the same content, for the journal layout
 sec = D.sections[0]
 sec.page_width, sec.page_height = Inches(8.5), Inches(11)
 for m in ("left_margin", "right_margin", "top_margin", "bottom_margin"):
@@ -86,7 +87,9 @@ for k, z in (("Title", 19), ("Heading 1", 14), ("Heading 2", 12)):
     s.paragraph_format.space_before, s.paragraph_format.space_after = Pt(0 if k == "Title" else 14), Pt(6)
 
 
-def P(t, style=None, italic=False, size=None, align=None, keep=False):
+def P(t, style=None, italic=False, size=None, align=None, keep=False, log=True):
+    if log:
+        BLOCKS.append(("p", t, style))
     p = D.add_paragraph(style=style)
     for i, x in enumerate(t.split("**")):
         r = p.add_run(x)
@@ -100,6 +103,7 @@ def P(t, style=None, italic=False, size=None, align=None, keep=False):
 
 
 def H(t, l=1):
+    BLOCKS.append(("h", t, l))
     D.add_heading(t, l)
 
 
@@ -111,7 +115,8 @@ def shade(c, col):
 
 
 def T(head, rows, widths, cap, size=8.5):
-    P(cap, size=10, keep=True)
+    BLOCKS.append(("t", head, rows, cap))
+    P(cap, size=10, keep=True, log=False)
     t = D.add_table(rows=1, cols=len(head))
     t.style = "Table Grid"
     t.autofit = False
@@ -143,11 +148,12 @@ def T(head, rows, widths, cap, size=8.5):
 
 
 def FIGURE(f, cap, w=6.4):
+    BLOCKS.append(("f", f, cap))
     p = D.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.keep_with_next = True
     p.add_run().add_picture(str(FIG / f), width=Inches(w))
-    P(cap, size=10)
+    P(cap, size=10, log=False)
 
 
 # footer page number
@@ -161,7 +167,9 @@ for ty, tx in (("begin", None), (None, "PAGE"), ("end", None)):
         e = OxmlElement("w:instrText"); e.text = tx
     r._r.append(e)
 
-D.add_paragraph("Capital Investment and Return on Invested Capital in Listed Companies: Industry Benchmarks from SEC Financial Statement Data", style="Title")
+TITLE = "Capital Investment and Return on Invested Capital in Listed Companies: Industry Benchmarks from SEC Financial Statement Data"
+BLOCKS.append(("title", TITLE))
+D.add_paragraph(TITLE, style="Title")
 P(f"{AU['name']}\n{AU['affiliation']}\n{AU['email']}  |  ORCID {AU['orcid']}")
 
 H("Abstract")
@@ -251,7 +259,7 @@ P("SIC codes describe products, not customers. These groups contain companies wi
 P(f"Sample size is the main finding here. Ordnance (348), ship and boat building (373), guided missiles and space vehicles (376), and search and navigation equipment (381) each have fewer than ten listed companies with a usable ROIC in {W} and are suppressed. Pooled with aircraft and parts (372), a step taken after seeing how small they were, they give {int(AD['roic_pretax']['companies'])} companies and a median pretax ROIC of {pc(AD['roic_pretax']['p50'])}, with a 95% interval of {pc(AD['roic_pretax']['median_ci_low'])} to {pc(AD['roic_pretax']['median_ci_high'])}. "
   f"As an outside check, total capital expenditure over total revenue for the pooled group was {pc(AD['capex_intensity']['aggregate_ratio'])}. DoD's 2023 study [7] reported 2.6% for the top ten aerospace and defense companies and 3.7% for the rest in its latest decade, from a different database and period.")
 H("5.4 Capital intensity and ROIC", 2)
-FIGURE("figure_3.png", f"**Figure 3.** (a) ROIC by fifths of companies ranked by capital intensity inside their major group, {W}: median, its 95% interval, and 25th to 75th percentile range. (b) Rank correlations with 95% intervals. The indented rows vary the within-industry test.")
+FIGURE("figure_3.png", f"**Figure 3.** (a) ROIC by fifths of companies ranked by capital intensity inside their major group, {W}: median, its 95% interval, and 25th to 75th percentile range. (b) Rank correlations with 95% intervals. The rows from \u201cProfitable only\u201d to \u201cCapital without goodwill\u201d vary the within-industry test.")
 P(f"There is no general association across companies. The pooled rank correlation is {a_(0)}, and the within-industry correlation is {a_(1)}. A near-zero rank correlation can hide a curve, and there is a mild one: median ROIC is {pc(qt.loc[1,'roic_median'])} in the lowest fifth of capital intensity, {pc(qt.loc[3,'roic_median'])} in the middle fifth and {pc(qt.loc[5,'roic_median'])} in the highest. Both ends contain many loss-making companies: {qt.loc[1,'share_negative_roic']*100:.0f}% of the lowest fifth and {qt.loc[5,'share_negative_roic']*100:.0f}% of the highest had a negative median ROIC, against {qt.loc[3,'share_negative_roic']*100:.0f}% in the middle.")
 P(f"The answer also changes with the measure. When investment is scaled by depreciation, which gauges expansion rather than capital intensity, the correlation is positive, {a_(6)}. When goodwill and intangibles are removed from capital, it is negative, {a_(7)}. Among profitable companies it is weakly negative, {a_(2)}. Inside companies over time, years of above-average capital intensity go with slightly lower ROIC in the same year, {a_(9)}, and in the next, {a_(10)}. New assets enter invested capital at once and may earn later, so a negative sign over such short horizons is partly arithmetic.")
 s_neg, s_pos = api[api.ci_high < 0], api[api.ci_low > 0]
@@ -317,3 +325,6 @@ D.core_properties.author, D.core_properties.title = AU["name"], "Capital Investm
 out = ROOT / "manuscript" / "P1_Capital_Investment_and_ROIC.docx"
 D.save(out)
 print("saved", out.name)
+
+import journal_layout
+journal_layout.render(BLOCKS, AU, REFS)

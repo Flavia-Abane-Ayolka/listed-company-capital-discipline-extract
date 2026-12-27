@@ -60,7 +60,7 @@ The dataset has {S['n_company_years']:,} company-years for {S['n_companies']:,} 
 | `data/processed/industry_year_percentiles.csv` | Percentiles by industry and year |
 | `data/PROVENANCE.csv`, `data/PROVENANCE_reference.csv` | Source, URL, access time, version, size, SHA-256, row counts and license for every input |
 | `outputs/tables/`, `outputs/figures/`, `outputs/stats.json` | Every table, figure and headline number |
-| `manuscript/` | Technical note P1 |
+| `manuscript/` | Technical note P1: journal-layout PDF, its LaTeX source in `latex/`, and a Word copy of the same text |
 | `docs/METHODOLOGY.md` | Definitions, alternatives considered and reasons |
 | `docs/DATA_DICTIONARY.md` | Every column |
 | `docs/VALIDATION_REPORT.md` | Checks against original filings |
@@ -78,7 +78,7 @@ export SEC_USER_AGENT="Your Name your@email"   # the SEC asks automated users to
 ./run_all.sh
 ```
 
-On Windows, run it in Git Bash or WSL. SEC may revise a quarterly file; compare the SHA-256 in `data/PROVENANCE.csv` if your numbers differ. The SEC frames and ticker files change daily, so the copies used here are kept in `data/reference/`. The tests need `company_year.csv`. To rebuild from those copies, skip step 2.
+On Windows, run it in Git Bash or WSL. SEC may revise a quarterly file; compare the SHA-256 in `data/PROVENANCE.csv` if your numbers differ. The SEC frames and ticker files change daily, so the copies used here are kept in `data/reference/`. The tests need `company_year.csv`. Rebuilding the PDF also needs LaTeX with REVTeX 4.2 (`texlive-publishers`); without it, the LaTeX source and the Word copy are still written. To rebuild from those copies, skip step 2.
 
 ## Exclusions
 
