@@ -1,0 +1,17 @@
+# Conflict-of-interest exclusions ("Rule 2 industries" and named companies).
+# SIC ranges are inclusive and apply to the four-digit SIC code EDGAR held at each filing date.
+sic_ranges:
+  retail_trade_NAICS_44_45:        {sic: [5200, 5999]}
+  grocery_wholesale_NAICS_4244:    {sic: [5140, 5149]}
+  food_manufacturing_NAICS_311:    {sic: [2000, 2099]}
+# Food service (NAICS 722) corresponds to SIC 5810-5813, which is already inside 5200-5999.
+# A company is removed from EVERY year if it ever carried an excluded SIC code in any
+# annual report in the source files, or carries one in EDGAR's current company record.
+apply_ever_rule: true
+
+# Individually named companies, removed from every year at the author's instruction under the
+# conflict-of-interest rule. To add one, use {cik: 0000000, name: "..."} and rerun from step 4.
+company_list_status: COMPLETE
+excluded_companies:
+  - {cik: 1509991, name: "Kosmos Energy Ltd."}
+  - {cik: 1021860, name: "NOV Inc. (formerly National Oilwell Varco, Inc.)"}
