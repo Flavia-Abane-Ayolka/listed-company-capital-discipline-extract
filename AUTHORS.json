@@ -1,7 +1,7 @@
 {
   "authors": [
     {"name": "Flavia Abane Ayolka, MBA, CA", "family": "Ayolka", "given": "Flavia Abane", "orcid": "0009-0002-0001-7550", "email": "ayolkaflavia@gmail.com",
-     "affiliation": "Independent Researcher, Westbrook, Maine, United States", "roles": ["Conceptualization"], "corresponding": true, "github": "Flavia-Abane-Ayolka"}
+     "affiliation": "Independent Researcher, Westbrook, Maine, United States", "roles": ["Conceptualization", "Validation"], "corresponding": true, "github": "Flavia-Abane-Ayolka"}
   ],
   "collaborators": []
 }
