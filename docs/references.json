@@ -1,0 +1,57 @@
+[
+ {
+  "text": "Defense Acquisition Regulations System, Department of Defense. Modernizing Department of Defense Profit Policy: Request for information. Federal Register 91(236), 80973-80975, December 10, 2026. FR Doc. 2026-25087, Docket DARS-2026-0661. https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25087.htm",
+  "read": true,
+  "note": "Read in full (govinfo)."
+ },
+ {
+  "text": "Damodaran, A. (2008). Return on Capital (ROC), Return on Invested Capital (ROIC) and Return on Equity (ROE): Measurement and Implications. SSRN. https://doi.org/10.2139/ssrn.1105499",
+  "read": true,
+  "note": "Definition sections read in the author's posted PDF (pages.stern.nyu.edu); later sections skimmed."
+ },
+ {
+  "text": "Nissim, D., & Penman, S. H. (1999). Ratio Analysis and Equity Valuation. Working paper, March 1999. https://doi.org/10.2139/ssrn.161222. Later version: Review of Accounting Studies, 6(1), 109-154 (2001), https://doi.org/10.1023/a:1011338221623",
+  "read": true,
+  "note": "1999 working paper read through an automated summary of its text; figures are from that version."
+ },
+ {
+  "text": "Gutiérrez, G., & Philippon, T. (2017). Investmentless Growth: An Empirical Investigation. Brookings Papers on Economic Activity, 2017(2), 89-190. https://doi.org/10.1353/eca.2017.0013",
+  "read": true,
+  "note": "Published version at brookings.edu read through an automated summary of roughly the first half of the text."
+ },
+ {
+  "text": "Hoberg, G., & Phillips, G. M. (2010). Text-Based Network Industries and Endogenous Product Differentiation. NBER Working Paper 15991. https://doi.org/10.3386/w15991. Later version: Journal of Political Economy, 124(5), 1423-1465 (2016), https://doi.org/10.1086/688176",
+  "read": true,
+  "note": "NBER version read through an automated summary; R-squared values are from its Table III."
+ },
+ {
+  "text": "Wang, C., & San Miguel, J. (2012). The Excessive Profits of Defense Contractors: Evidence and Determinants. Naval Postgraduate School report NPS-FM-12-005. https://apps.dtic.mil/sti/pdfs/ADA558985.pdf. Later version: Journal of Public Procurement, 12(3), 386-406, https://doi.org/10.1108/jopp-12-03-2012-b004",
+  "read": true,
+  "note": "NPS report read through an automated summary."
+ },
+ {
+  "text": "Department of Defense, Office of the Under Secretary of Defense for Acquisition and Sustainment (2023). Contract Finance Study Report. https://www.acq.osd.mil/asda/dpc/pcf/finance-study.html",
+  "read": true,
+  "note": "Main report read through an automated summary of its text. Check these against the PDF: 124 companies and 8 of 9 measures (pp. 18, 21); capital expenditure of 2.6% and 3.7% of sales (capital expenditure section, Figure 5B); profit rate is not an annualized return (p. 46)."
+ },
+ {
+  "text": "U.S. Securities and Exchange Commission. Financial Statement Data Sets, 2009 Q1 to 2026 Q3, and field guide. https://www.sec.gov/dera/data/financial-statement-data-sets. Accessed December 27, 2026.",
+  "read": true,
+  "note": "Field guide read; data used."
+ },
+ {
+  "text": "U.S. Census Bureau. 1987 SIC to 2002 NAICS concordance. https://www.census.gov/naics/concordances/1987_SIC_to_2002_NAICS.xls. Accessed December 27, 2026.",
+  "read": true,
+  "note": "Data used."
+ },
+ {
+  "text": "U.S. Securities and Exchange Commission. Interactive Data to Improve Financial Reporting; Final rule, Release No. 33-9002. 74 FR 6776, February 10, 2009.",
+  "read": true,
+  "note": "Phase-in dates confirmed in published summaries of the rule by law and accounting firms and the SEC press release 2008-300, not in the rule text."
+ },
+ {
+  "text": "Defense Federal Acquisition Regulation Supplement 215.404-71-4, Facilities capital employed. https://www.acquisition.gov/dfars/215.404-71-4-facilities-capital-employed. Accessed December 27, 2026.",
+  "read": true,
+  "note": "Page read through an automated summary. The notice cites the overhauled numbering, 215.404-970 and 215.404-971; confirm which text is in force before quoting."
+ }
+]
