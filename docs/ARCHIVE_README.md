@@ -1,4 +1,4 @@
-# Listed-Company Capital Discipline Archive (SEC annual-report data, snapshot of 27 December 2026)
+# Listed-Company Capital Discipline Archive
 
 Compiled by Flavia Abane Ayolka, Independent Researcher, https://orcid.org/0009-0002-0001-7550.
 
