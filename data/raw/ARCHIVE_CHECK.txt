@@ -1,0 +1,7 @@
+Archive check, 2026-12-27 08:39 UTC
+
+SEC files whose SHA-256 matches the provenance log (71 quarterly files and the field guide): 72 of 72
+num rows: 21,192,131 extracted = 19,649,439 in this archive + 1,542,692 left out under the conflict-of-interest rule
+pre rows: 9,032,799 extracted = 8,370,606 in this archive + 662,193 left out under the conflict-of-interest rule
+sub rows (filing index, all kept): 100,332; filings without statement rows here: 7,752
+company_year.csv rows: 36,806
