@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: dataset
 title: "Listed-Company Capital Discipline Benchmark"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-27"
 authors:
   - family-names: "Ayolka"

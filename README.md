@@ -88,7 +88,7 @@ This benchmark adds an open, rebuildable source for every number, sample sizes a
 
 ## AI use disclosure
 
-Anthropic's Claude wrote the code, ran the analysis, checked extracted values against filings, and drafted the documentation and the technical note to the author's specification. All analyses reported here are executed through the reproducible pipeline in `code/`. The author set the research requirements and exclusion rules, reviewed the code, verified the results, and takes full responsibility for the research, analysis, and content.
+Anthropic's Claude was used to assist with developing and debugging the data-processing and statistical-analysis code, running the analysis, checking extracted values against filings, and drafting and editing the documentation and technical note. All analyses reported here are executed through the reproducible pipeline in `code/`. The author set the research requirements and exclusion rules, reviewed the code and outputs, verified the reported results against the underlying sources, edited the documentation, and takes full responsibility for the research, analysis, and content.
 
 ## Citation
 
