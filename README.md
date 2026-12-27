@@ -49,7 +49,7 @@ New here? Start with [docs/START_HERE.md](docs/START_HERE.md). Before quoting a 
 | `paper/` | Technical note (PDF, LaTeX source and Word copy), figures and `stats.json` |
 | `code/` | Numbered scripts in run order, and every threshold and tag list in `code/config/` |
 
-The annual-report rows taken from the SEC files are in the separate Archive deposit on Zenodo, because they are too large for GitHub: **Listed-Company Capital Discipline Archive: SEC annual-report data, snapshot of 27 December 2026**, https://doi.org/10.5281/zenodo.25680074
+The annual-report rows taken from the SEC files are in the separate Archive deposit on Zenodo, because they are too large for GitHub: **Listed-Company Capital Discipline Archive**, https://doi.org/10.5281/zenodo.25680074
 
 ## Run it
 

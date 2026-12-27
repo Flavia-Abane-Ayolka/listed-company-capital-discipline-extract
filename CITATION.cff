@@ -22,7 +22,7 @@ license: CC-BY-4.0
 repository-code: "https://github.com/Flavia-Abane-Ayolka/listed-company-capital-discipline-extract"
 references:
   - type: data
-    title: "Listed-Company Capital Discipline Archive: SEC annual-report data, snapshot of 27 December 2026"
+    title: "Listed-Company Capital Discipline Archive"
     authors:
       - family-names: "Ayolka"
         given-names: "Flavia Abane"
