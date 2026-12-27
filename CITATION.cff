@@ -1,14 +1,32 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: dataset
-title: "Listed-Company Capital Discipline Extract: Capital Expenditure Intensity and Return on Invested Capital by Industry Group, Fiscal Years 2011-2025"
+title: "Listed-Company Capital Discipline Benchmark"
 version: "1.0.0"
+date-released: "2026-12-27"
 authors:
   - family-names: "Ayolka"
     given-names: "Flavia Abane"
     orcid: "https://orcid.org/0009-0002-0001-7550"
-    affiliation: "Independent Researcher"
+    affiliation: "Independent Researcher, Westbrook, Maine, USA"
+abstract: >-
+  Industry benchmarks of capital expenditure intensity and return on invested capital
+  (ROIC) for U.S. listed companies, built from public SEC filings: 36,806 company-years
+  for 5,123 companies, fiscal years 2011 to 2025, with percentiles, sample sizes and 95%
+  ranges by SIC industry. In 2021-2025 the median company spent 2.6% of revenue on
+  capital expenditure and earned a 4.7% ROIC after tax. The within-industry rank
+  correlation between the two was -0.02 (95% range -0.06 to 0.02). Retail, food,
+  grocery wholesale and financial companies are excluded. The source data are in the
+  companion Archive, https://doi.org/10.5281/zenodo.25680074.
 license: CC-BY-4.0
-keywords: [capital expenditure, return on invested capital, industry benchmarks, XBRL, SEC Financial Statement Data Sets]
-doi: 10.5281/zenodo.25680074
 repository-code: "https://github.com/Flavia-Abane-Ayolka/listed-company-capital-discipline-extract"
+references:
+  - type: dataset
+    title: "Listed-Company Capital Discipline Archive: SEC annual-report data, snapshot of 27 December 2026"
+    authors:
+      - family-names: "Ayolka"
+        given-names: "Flavia Abane"
+        orcid: "https://orcid.org/0009-0002-0001-7550"
+    doi: "10.5281/zenodo.25680074"
+    date-released: "2026-12-27"
+keywords: ["capital expenditure", "return on invested capital", "industry benchmarks", "XBRL", "SEC filings", "open government data"]
