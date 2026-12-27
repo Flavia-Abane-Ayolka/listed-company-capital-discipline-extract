@@ -312,9 +312,9 @@ P("The author is an independent researcher. Retail, grocery wholesale, food manu
 H("Funding")
 P("This research received no funding.")
 H("Use of artificial intelligence")
-P("An AI assistant (Claude, made by Anthropic) wrote the code, ran the analysis, checked extracted values against filings and drafted this text to the author's specification. The author is responsible for the content.")
+P("An AI assistant (Claude, made by Anthropic) wrote the code, ran the analysis, checked extracted values against filings and drafted this text to the author's specification. The author reviewed the code, verified the results and is responsible for the content.")
 H("Author contributions")
-P(f"{AU['name']}: conceptualization, research requirements and exclusion rules.")
+P(f"{AU['name']}: conceptualization, research requirements, exclusion rules, code review and verification of results.")
 
 H("References")
 REFS = json.loads((ROOT / "docs/references.json").read_text())
