@@ -44,7 +44,7 @@ NOTE_DOI, BENCH_DOI = "https://doi.org/10.5281/zenodo.25680317", "https://doi.or
 SITE = "https://flavia-abane-ayolka.github.io/listed-company-capital-discipline-extract/"
 ORC = "https://orcid.org/0009-0002-0001-7550"
 TITLE = "Listed-Company Capital Discipline Extract: Archive and Benchmark"
-ARCH = "Listed-Company Capital Discipline Archive: SEC annual-report data, snapshot of 27 December 2026"
+ARCH = "Listed-Company Capital Discipline Archive"
 n = lambda v: f"{int(v):,}"
 rho = lambda i: f"{A.spearman_rho[i]:.2f} (95% range {A.ci_low[i]:.2f} to {A.ci_high[i]:.2f})"
 rob = ROB[ROB.measure == "roic"].set_index("variant")["median"]
@@ -243,7 +243,7 @@ For comparisons, select a SIC group in the [benchmark table](../data/processed/i
 - **Licenses:** code MIT; compiled data and documents CC BY 4.0; the underlying federal records are US government works.
 """)
 
-(ROOT / "docs/ARCHIVE_README.md").write_text(f"""# {ARCH.replace(': SEC', ' (SEC').replace(', snapshot', ', snapshot')})
+(ROOT / "docs/ARCHIVE_README.md").write_text(f"""# {ARCH}
 
 Compiled by Flavia Abane Ayolka, Independent Researcher, {ORC}.
 
