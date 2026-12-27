@@ -1,0 +1,41 @@
+QA REPORT
+============================================================
+
+Rows left after each step
+------------------------------------------------------------
+All annual-report submissions (10-K, 10-KT and amendments)                      100,332  14,104
+Original annual reports (10-K; amendments and transition reports set aside)      94,368  14,007
+Fiscal years 2011 to 2025                                                        92,364  13,932
+One report per company and fiscal year                                           92,270  13,932
+Conflict-of-interest industries removed (company-level rule)                     85,308  12,955
+Individually named companies removed                                             85,278  12,953
+Financial companies removed (SIC 6000-6999)                                      61,738   9,053
+Missing or nonoperating industry code removed (blank, 8880-9999)                 61,622   9,030
+Public float above zero on the cover page                                        55,315   8,119
+Current and prior balance sheet dates found; balance sheet balances within 1%    54,581   8,031
+Revenue of at least $10 million                                                  36,808   5,125
+Duplicate statements under a second company number removed                       36,806   5,123
+Company-years with capital expenditure intensity                                 36,025   5,034
+Company-years with return on invested capital                                    31,239   4,367
+Core sample: both measures available                                             30,765   4,318
+
+Company-years by measure
+------------------------------------------------------------
+Both measures available                                                          30,765   4,318
+No capital expenditure line found (left blank)                                      673
+Capital expenditure with a negative sign (left blank)                                97
+Interest but no debt line found (return left blank)                                 205
+Average invested capital under $10 million (return left blank)                    4,821
+
+Checks against original 10-K documents
+------------------------------------------------------------
+company-years 120, values 1,057, matched automatically 1,053, read by hand 4, confirmed 1,057
+
+Exclusion rules
+------------------------------------------------------------
+                                             rule  sic_low  sic_high  companies_ever_in_range  company_years_in_range
+                         retail_trade_NAICS_44_45   5200.0    5999.0                      689                    4407
+                     grocery_wholesale_NAICS_4244   5140.0    5149.0                       38                     241
+                     food_manufacturing_NAICS_311   2000.0    2099.0                      274                    1589
+extra company-years removed only by the ever rule      NaN       NaN                      193                     725
+                     individually named companies      NaN       NaN                        2                      30
