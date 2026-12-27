@@ -90,6 +90,12 @@ This benchmark adds an open, rebuildable source for every number, sample sizes a
 
 Anthropic's Claude was used to assist with developing and debugging the data-processing and statistical-analysis code, running the analysis, checking extracted values against filings, and drafting and editing the documentation and technical note. All analyses reported here are executed through the reproducible pipeline in `code/`. The author set the research requirements and exclusion rules, reviewed the code and outputs, verified the reported results against the underlying sources, edited the documentation, and takes full responsibility for the research, analysis, and content.
 
+## On Zenodo
+
+- **Archive** (source data): https://doi.org/10.5281/zenodo.25680074
+- **Benchmark** (this repository, latest version): https://doi.org/10.5281/zenodo.25681507
+- **Technical note** (latest version): https://doi.org/10.5281/zenodo.25680317
+
 ## Citation
 
 See `CITATION.cff`.
