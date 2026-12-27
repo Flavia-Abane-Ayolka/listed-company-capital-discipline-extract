@@ -1,6 +1,8 @@
 # Methodology
 
-This file explains how each number is made and why. The technical note gives the short version. All thresholds are in `config/config.yml` and all tag lists in `config/tags.yml`.
+*Plain-language header: the technical detail behind each measure. You do not need it to read the results.*
+
+This file explains how each number is made and why. The technical note gives the short version. All thresholds are in `code/config/config.yml` and all tag lists in `code/config/tags.yml`.
 
 ## Pipeline
 
@@ -13,7 +15,8 @@ This file explains how each number is made and why. The technical note gives the
 | 5 | `05_analyze.py` | Benchmarks, association tests, robustness, headline numbers |
 | 6 | `06_exclusion_mapping_audit.py` | Tests the SIC ranges against the NAICS rule |
 | 7 | `07_validate_filings.py` | Checks a sample against the 10-K documents |
-| 8-10 | `08_figures.py`, `09_manuscript.py`, `10_docs.py` | Figures, technical note, documents |
+| 8-10 | `08_figures.py`, `09_manuscript.py`, `10_docs.py` | Figures, technical note, documents and website page |
+| 11 | `11_package_archive.py` | Checks fingerprints and builds the Zenodo Archive |
 
 ## Unit, period and dates
 
@@ -61,10 +64,10 @@ One row is one company (CIK) in one fiscal year. Year-ends from January to May b
 | Food service, NAICS 722 | 5810-5813, inside 5200-5999 | |
 | Grocery wholesale, NAICS 4244 | 5140-5149 | |
 | Food manufacturing, NAICS 311 | 2000-2099 | Also removes beverages, which NAICS puts in 312 |
-| Individually named companies | by company number | Listed in `config/coi_exclusions.yml`; removed from every year |
+| Individually named companies | by company number | Listed in `code/config/coi_exclusions.yml`; removed from every year |
 
-A company is removed from all years if it ever filed an annual report under an excluded code. SEC data carry SIC only, so NAICS exclusions cannot be applied directly. The Census concordance works at establishment level, while EDGAR gives one code per company. The audit files are `outputs/tables/sic_naics_over_exclusion.csv`, `sic_naics_possible_leaks.csv` and `exclusion_review_list.csv`. No statistic was computed for excluded industries.
+A company is removed from all years if it ever filed an annual report under an excluded code. SEC data carry SIC only, so NAICS exclusions cannot be applied directly. The Census concordance works at establishment level, while EDGAR gives one code per company. The audit files are `data/processed/sic_naics_over_exclusion.csv`, `sic_naics_possible_leaks.csv` and `exclusion_review_list.csv`. No statistic was computed for excluded industries.
 
 ## Changes made after seeing output
 
-Tag and label rules were corrected three times after validation (see `VALIDATION_REPORT.md`). The effective tax variant was changed to keep loss years. The pooled aerospace group and the interval on the fifths were added. No threshold in `config.yml` was changed.
+Tag and label rules were corrected three times after validation (see `VERIFICATION.md`). The effective tax variant was changed to keep loss years. The pooled aerospace group and the interval on the fifths were added. No threshold in `config.yml` was changed.
