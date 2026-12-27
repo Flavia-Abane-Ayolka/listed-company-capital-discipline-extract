@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="Industry benchmarks of capital investment and return on invested capital for {{CO}} U.S. listed companies, built from public SEC filings.">
+<meta name="author" content="Flavia Abane Ayolka">
+<style>
+  :root { --ink:#1d2433; --muted:#5b6475; --line:#e3e6ec; --accent:#1f5fa8; --bg:#fbfbf9; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); background:var(--bg); line-height:1.6; font-size:18px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  header { background:#14213d; color:#fff; padding: 56px 0 44px; }
+  header .kicker { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:#b9c7e4; margin:0 0 12px; }
+  header h1 { font-size: 40px; line-height:1.15; margin:0 0 16px; font-weight:normal; }
+  header p.lede { font-size:20px; color:#e7ecf6; margin:0 0 24px; max-width: 680px; }
+  .byline { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:15px; color:#d7deec; }
+  .byline a { color:#fff; }
+  .buttons { margin-top:24px; display:flex; flex-wrap:wrap; gap:12px; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .btn { display:inline-block; padding:10px 18px; border-radius:6px; text-decoration:none; font-size:15px; font-weight:600; }
+  .btn.primary { background:#fff; color:#14213d; }
+  .btn.ghost { border:1px solid #8ea2cc; color:#fff; }
+  main { padding: 16px 0 48px; }
+  h2 { font-size: 27px; font-weight:normal; margin: 48px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  ol.findings { padding-left: 0; list-style:none; counter-reset:f; }
+  ol.findings li { counter-increment:f; position:relative; padding: 18px 20px 18px 64px; margin: 0 0 14px; background:var(--card); border:1px solid var(--line); border-radius:8px; }
+  ol.findings li::before { content: counter(f); position:absolute; left:20px; top:16px; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; font-family: system-ui, sans-serif; font-size:15px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  ol.findings strong { display:block; margin-bottom:4px; }
+  figure { margin: 28px 0; background:var(--card); border:1px solid var(--line); border-radius:8px; padding: 16px; }
+  figure img { width:100%; height:auto; display:block; }
+  figcaption { font-size:15px; color:var(--muted); margin-top:10px; font-style:italic; }
+  ol.steps li { margin-bottom:8px; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14.5px; background:#eef1f6; padding: 1px 5px; border-radius:4px; }
+  table { width:100%; border-collapse: collapse; font-size:16px; background:var(--card); }
+  th, td { text-align:left; padding: 9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-family: system-ui, sans-serif; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+  .cite { background:var(--card); border-left:4px solid var(--accent); padding: 14px 18px; font-size:16px; }
+  a { color: var(--accent); }
+  footer { border-top:1px solid var(--line); padding: 24px 0 40px; font-family: system-ui, sans-serif; font-size:14px; color:var(--muted); }
+  @media (max-width: 600px) { body{font-size:17px;} header h1{font-size:30px;} ol.findings li{padding-left:56px;} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">Open data &middot; Corporate capital investment</p>
+    <h1>{{TITLE}}</h1>
+    <p class="lede">Industry benchmarks from {{CY}} company-years of public SEC filings: how much U.S. listed companies spend on capital investment, and what they earn on the capital invested in them.</p>
+    <div class="byline">Flavia Abane Ayolka, Independent Researcher &middot; <a href="https://orcid.org/0009-0002-0001-7550">ORCID 0009-0002-0001-7550</a></div>
+    <div class="buttons">
+      <a class="btn primary" href="{{DOI}}">Archive on Zenodo (DOI)</a>
+      <a class="btn ghost" href="{{REPO}}">Code and data on GitHub</a>
+      <a class="btn ghost" href="paper/P1_Capital_Investment_and_ROIC.pdf">Technical note (PDF)</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>What it shows</h2>
+  <ol class="findings">
+{{FINDINGS}}
+  </ol>
+
+{{FIGURES}}
+
+  <h2>Use a benchmark in three steps</h2>
+  <ol class="steps">
+{{STEPS}}
+  </ol>
+
+  <h2>What is available</h2>
+  <table>
+    <tr><th>Item</th><th>Contents</th></tr>
+{{ROWS}}
+  </table>
+  <p>Before quoting a number, read the <a href="{{REPO}}/blob/main/docs/LIMITATIONS.md">limitations</a>. New to the project? Start with <a href="{{REPO}}/blob/main/docs/START_HERE.md">Start Here</a>.</p>
+
+  <h2>Earlier work</h2>
+  <p>{{EARLY}}</p>
+
+  <h2>Cite</h2>
+  <p class="cite">{{CITE}}</p>
+</main>
+
+<footer>
+  <div class="wrap">Code: MIT. Compiled data and documents: CC BY 4.0. Source records are works of the US government. This is not an official government product.</div>
+</footer>
+</body>
+</html>
