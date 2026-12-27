@@ -148,7 +148,7 @@ where $D$ is debt, $E$ equity, $M$ redeemable interests, $C$ cash and $I$ short-
         elif kind == "f":
             k, c = cap(b[2])
             tall = b[1] == "fig2_industry_benchmarks"
-            out.append("\n".join([r"\begin{figure*}[t]", r"\centering", r"\includegraphics[" + (r"width=\textwidth,height=.84\textheight,keepaspectratio" if tall else r"width=.88\textwidth") + "]{" + b[1] + ".pdf}",
+            out.append("\n".join([r"\begin{figure*}[t]", r"\centering", r"\includegraphics[" + (r"width=.945\textwidth,height=.84\textheight,keepaspectratio" if tall else r"width=.88\textwidth") + "]{" + b[1] + ".pdf}",
                                   rf"\caption{{\label{{f{k}}}{c}}}", r"\end{figure*}"]))
     out += [r"\begin{thebibliography}{99}"] + [rf"\bibitem{{r{j}}} {esc(r['text'])}" for j, r in enumerate(refs, 1)] + [r"\end{thebibliography}", r"\end{document}", ""]
     (TEX / f"{NAME}.tex").write_text("\n".join(out))

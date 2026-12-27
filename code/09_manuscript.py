@@ -312,7 +312,7 @@ P("The author is an independent researcher. Retail, grocery wholesale, food manu
 H("Funding")
 P("This research received no funding.")
 H("Use of artificial intelligence")
-P("An AI assistant (Claude, made by Anthropic) wrote the code, ran the analysis, checked extracted values against filings and drafted this text to the author's specification. The author reviewed the code, verified the results and is responsible for the content.")
+P("Anthropic's Claude was used to assist with developing and debugging the data-processing and statistical-analysis code, running the analysis, checking extracted values against filings, and drafting and editing the documentation and technical note. All analyses reported here are executed through the reproducible pipeline in the project repository. The author set the research requirements and exclusion rules, reviewed the code and outputs, verified the reported results against the underlying sources, edited the documentation, and takes full responsibility for the research, analysis, and content.")
 H("Author contributions")
 P(f"{AU['name']}: conceptualization, research requirements, exclusion rules, code review and verification of results.")
 
