@@ -39,6 +39,8 @@ ROB = pd.read_csv(TAB / "robustness.csv")
 AI = pd.read_csv(TAB / "association_by_industry.csv")
 AD = S["ad_pool"]
 REPO, DOI = "https://github.com/Flavia-Abane-Ayolka/listed-company-capital-discipline-extract", "https://doi.org/10.5281/zenodo.25680074"
+# DOIs that always open the latest version of the Zenodo record
+NOTE_DOI, BENCH_DOI = "https://doi.org/10.5281/zenodo.25680317", "https://doi.org/10.5281/zenodo.25681507"
 SITE = "https://flavia-abane-ayolka.github.io/listed-company-capital-discipline-extract/"
 ORC = "https://orcid.org/0009-0002-0001-7550"
 TITLE = "Listed-Company Capital Discipline Extract: Archive and Benchmark"
@@ -154,6 +156,12 @@ Retail (SIC 5200-5999, which includes food service), grocery wholesale (5140-514
 
 Anthropic's Claude was used to assist with developing and debugging the data-processing and statistical-analysis code, running the analysis, checking extracted values against filings, and drafting and editing the documentation and technical note. All analyses reported here are executed through the reproducible pipeline in `code/`. The author set the research requirements and exclusion rules, reviewed the code and outputs, verified the reported results against the underlying sources, edited the documentation, and takes full responsibility for the research, analysis, and content.
 
+## On Zenodo
+
+- **Archive** (source data): {DOI}
+- **Benchmark** (this repository, latest version): {BENCH_DOI}
+- **Technical note** (latest version): {NOTE_DOI}
+
 ## Citation
 
 See `CITATION.cff`.
@@ -163,7 +171,8 @@ See `CITATION.cff`.
 html = lambda t: re.sub(r"`([^`]+)`", r"<code>\1</code>", t.replace("&", "&amp;").replace("<", "&lt;"))
 T_ = (Path(__file__).with_name("website_template.html")).read_text()
 rows = [f'<tr><td><a href="{DOI}">Archive (Zenodo)</a></td><td>Annual-report rows from all {len(prov) - 1} SEC quarterly files available on 27 December 2026, the reference files, the company-year dataset and the provenance logs, each file with a SHA-256 fingerprint</td></tr>',
-        f'<tr><td><a href="{REPO}/blob/main/paper/P1_Capital_Investment_and_ROIC.pdf">Technical note (PDF)</a></td><td>Capital Investment and Return on Invested Capital in Listed Companies</td></tr>']
+        f'<tr><td><a href="{BENCH_DOI}">Benchmark (Zenodo)</a></td><td>This repository, archived with a DOI, latest version</td></tr>',
+        f'<tr><td><a href="{NOTE_DOI}">Technical note (Zenodo)</a></td><td>Capital Investment and Return on Invested Capital in Listed Companies. Also as a <a href="{REPO}/blob/main/paper/P1_Capital_Investment_and_ROIC.pdf">PDF on GitHub</a></td></tr>']
 rows += [f'<tr><td><a href="{REPO}/' + (f'blob/main/data/processed/{a}' if "*" not in a else "tree/main/data/processed") + f'">{a}</a></td><td>{html(b)}</td></tr>' for a, b in FILES[:6]]
 rows += [f'<tr><td><a href="{REPO}/tree/main/code">code/</a></td><td>Numbered scripts that rebuild every number from the Archive</td></tr>']
 for k, v in dict(TITLE=TITLE, REPO=REPO, DOI=DOI, CY=n(S["n_company_years"]), CO=n(S["n_companies"]),
