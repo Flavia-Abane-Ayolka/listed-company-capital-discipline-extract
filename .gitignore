@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.pytest_cache/
+data/raw/sec_quarterly_zips/
+data/raw/sec_extract/
+data/raw/company_year.csv
+data/work/
+data/processed/company_year.csv
+release/
+logs/
